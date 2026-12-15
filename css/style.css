@@ -150,7 +150,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-.section-heading > p:last-child {
+.section-heading>p:last-child {
     color: #64748b;
     font-size: 16px;
 }
@@ -216,7 +216,7 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-.about-content > p:not(.section-subtitle) {
+.about-content>p:not(.section-subtitle) {
     color: #64748b;
     font-size: 16px;
     margin-bottom: 30px;
@@ -339,7 +339,7 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-.contact-cta > p:not(.section-subtitle) {
+.contact-cta>p:not(.section-subtitle) {
     color: #d1d5db;
     font-size: 16px;
     margin-bottom: 30px;
@@ -418,4 +418,722 @@ nav a:hover {
     border-top: 1px solid #40515e;
     padding-top: 20px;
     text-align: center;
+}
+
+/* Page hero */
+.page-hero {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.page-hero h2 {
+    font-size: 46px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.page-hero>p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* About history */
+.about-history {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.about-history>div {
+    flex: 1;
+}
+
+.about-history h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-history p:not(.section-subtitle) {
+    color: #64748b;
+}
+
+.about-history-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* About activity */
+.about-activity {
+    padding: 80px 8%;
+}
+
+/* About advantages */
+.about-advantages {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.advantages-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.advantage-card {
+    padding: 30px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+}
+
+.advantage-card h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.advantage-card h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.advantage-card p {
+    color: #64748b;
+}
+
+/* Window types */
+.window-types {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.window-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.window-card {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.window-image {
+    height: 300px;
+    overflow: hidden;
+}
+
+.window-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.window-card:hover .window-image img {
+    transform: scale(1.05);
+}
+
+.window-content {
+    padding: 30px;
+}
+
+.window-content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.window-content p {
+    color: #64748b;
+}
+
+/* Window advantages */
+.window-advantages {
+    padding: 80px 8%;
+}
+
+.window-advantages-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.window-advantages-container article {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.window-advantages-container h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.window-advantages-container h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.window-advantages-container p {
+    color: #64748b;
+}
+
+/* Window installation */
+.window-installation {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.window-installation-content,
+.window-installation-image {
+    flex: 1;
+}
+
+.window-installation-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.window-installation-content>p:last-child {
+    color: #64748b;
+}
+
+.window-installation-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Door types */
+.door-types {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.door-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.door-card {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.door-image {
+    height: 280px;
+    overflow: hidden;
+}
+
+.door-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.door-card:hover .door-image img {
+    transform: scale(1.05);
+}
+
+.door-content {
+    padding: 25px;
+}
+
+.door-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.door-content p {
+    color: #64748b;
+}
+
+/* Door advantages */
+.door-advantages {
+    padding: 80px 8%;
+}
+
+.door-advantages-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.door-advantages-container article {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.door-advantages-container h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.door-advantages-container h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.door-advantages-container p {
+    color: #64748b;
+}
+
+/* Door installation */
+.door-installation {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.door-installation-content,
+.door-installation-image {
+    flex: 1;
+}
+
+.door-installation-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.door-installation-content>p:last-child {
+    color: #64748b;
+}
+
+.door-installation-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ERKADO Hero */
+.erkado-hero {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+}
+
+.erkado-hero-content,
+.erkado-hero-image {
+    flex: 1;
+}
+
+.erkado-hero-content h2 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.erkado-hero-content>p:not(.section-subtitle) {
+    color: #64748b;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.erkado-button {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: background-color 0.2s ease;
+}
+
+.erkado-button:hover {
+    background-color: var(--accent-color);
+}
+
+.erkado-hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Door collections */
+.door-collections {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.erkado-categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.erkado-category {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.erkado-category-image {
+    height: 350px;
+    overflow: hidden;
+}
+
+.erkado-category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.erkado-category:hover .erkado-category-image img {
+    transform: scale(1.05);
+}
+
+.erkado-category-content {
+    padding: 30px;
+}
+
+.erkado-category-content h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.erkado-category-content p {
+    color: #64748b;
+}
+
+
+/* ERKADO Features */
+.erkado-features {
+    padding: 80px 8%;
+}
+
+.erkado-features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.erkado-features-container article {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.erkado-features-container h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.erkado-features-container h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.erkado-features-container p {
+    color: #64748b;
+}
+
+
+/* ERKADO Showroom */
+.erkado-showroom {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.erkado-showroom-image,
+.erkado-showroom-content {
+    flex: 1;
+}
+
+.erkado-showroom-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.erkado-showroom-content h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.erkado-showroom-content>p:not(.section-subtitle) {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+
+/* Blind types */
+.blind-types {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.blind-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.blind-card {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.blind-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.blind-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.blind-card:hover .blind-image img {
+    transform: scale(1.05);
+}
+
+.blind-content {
+    padding: 25px;
+}
+
+.blind-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.blind-content p {
+    color: #64748b;
+}
+
+/* Blind advantages */
+.blind-advantages {
+    padding: 80px 8%;
+}
+
+.blind-advantages-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.blind-advantages-container article {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.blind-advantages-container h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.blind-advantages-container h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.blind-advantages-container p {
+    color: #64748b;
+}
+
+/* Blind installation */
+.blind-installation {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.blind-installation-content,
+.blind-installation-image {
+    flex: 1;
+}
+
+.blind-installation-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.blind-installation-content>p:last-child {
+    color: #64748b;
+}
+
+.blind-installation-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Gallery sections */
+.gallery-section {
+    padding: 80px 8%;
+}
+
+.gallery-section-light {
+    background-color: var(--white-color);
+}
+
+/* Gallery grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Image captions */
+.gallery-item figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    color: var(--white-color);
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Contact information */
+.contact-information {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.contact-information-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    padding: 35px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #64748b;
+}
+
+/* Working hours */
+.contact-hours {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+}
+
+.contact-hours-content,
+.contact-hours-details {
+    flex: 1;
+}
+
+.contact-hours-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.contact-hours-content>p:last-child {
+    color: #64748b;
+}
+
+.contact-hours-details {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.contact-hours-details p {
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.contact-hours-details p:last-child {
+    border-bottom: none;
+}
+
+/* Location */
+.contact-location {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.contact-map {
+    width: 100%;
+    height: 400px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
 }
