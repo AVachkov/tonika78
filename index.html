@@ -4,7 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
     <title>Тоника 78 | Дограма, врати и щори</title>
 </head>
 
@@ -250,7 +255,13 @@
 
     <!-- Lightbox -->
     <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <img id="lightbox-image" src="" alt="">
+
+        <button class="lightbox-close" onclick="closeLightbox()">
+            &times;
+        </button>
+
+        <img id="lightbox-image" src="" alt="" onclick="event.stopPropagation()">
+
     </div>
 
     <a href="#" class="back-to-top" aria-label="Връщане най-горе">

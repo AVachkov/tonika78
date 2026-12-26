@@ -4,7 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
     <title>ТОНИКА 78</title>
 </head>
 
@@ -40,8 +45,14 @@
             <p>Разгледайте част от нашите продукти и реализирани проекти.</p>
         </section>
 
+        <nav class="gallery-navigation">
+            <a href="#windows-gallery">Дограма</a>
+            <a href="#doors-gallery">Врати</a>
+            <a href="#blinds-gallery">Щори</a>
+        </nav>
+
         <!-- Windows gallery -->
-        <section class="gallery-section gallery-section-light">
+        <section id="windows-gallery" class="gallery-section gallery-section-light">
 
             <div class="section-heading">
                 <p class="section-subtitle">НАШИТЕ ПРОДУКТИ</p>
@@ -51,16 +62,12 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-window-1.jpg"
-                    alt="Дограма"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-window-1.jpg" alt="Дограма" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-window-2.jpg"
-                    alt="Дограма"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-window-2.jpg" alt="Дограма" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -69,7 +76,7 @@
         </section>
 
         <!-- Doors gallery -->
-        <section class="gallery-section gallery-section-light">
+        <section id="doors-gallery" class="gallery-section">
 
             <div class="section-heading">
                 <p class="section-subtitle">НАШИТЕ ПРОДУКТИ</p>
@@ -79,16 +86,12 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-door-1.jpg"
-                    alt="Врата"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-door-1.jpg" alt="Врата" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-door-2.jpg"
-                    alt="Врата"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-door-2.jpg" alt="Врата" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -97,7 +100,7 @@
         </section>
 
         <!-- Blinds gallery -->
-        <section class="gallery-section">
+        <section id="blinds-gallery" class="gallery-section gallery-section-light">
 
             <div class="section-heading">
                 <p class="section-subtitle">НАШИТЕ ПРОДУКТИ</p>
@@ -107,16 +110,12 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-blind-1.jpg"
-                    alt="Щори"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-blind-1.jpg" alt="Щори" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-blind-2.jpg"
-                    alt="Щори"
-                    onclick="openLightbox(this)">
+                    <img src="images/gallery-blind-2.jpg" alt="Щори" onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -190,7 +189,13 @@
 
     <!-- Lightbox -->
     <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <img id="lightbox-image" src="" alt="">
+
+        <button class="lightbox-close" onclick="closeLightbox()">
+            &times;
+        </button>
+
+        <img id="lightbox-image" src="" alt="" onclick="event.stopPropagation()">
+
     </div>
 
     <a href="#" class="back-to-top" aria-label="Връщане най-горе">

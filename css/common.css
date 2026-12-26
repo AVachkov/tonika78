@@ -1,0 +1,337 @@
+/* Google Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Color palette */
+:root {
+    --primary-color: #263D50;
+    --accent-color: #B88A5A;
+    --background-color: #F3F4F2;
+    --white-color: #FFFFFF;
+    --text-color: #263D50;
+}
+
+/* General styles */
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---------- Header ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 8%;
+    background-color: var(--white-color);
+}
+
+/* Logo */
+header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+/* ---------- Navigation ---------- */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+.brand-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.brand-link:hover img {
+    transform: scale(1.05);
+}
+
+/* ---------- Page hero ---------- */
+.page-hero {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.page-hero h2 {
+    font-size: 46px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.page-hero>p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* ---------- Section heading ---------- */
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-subtitle {
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.erkado-text {
+    color: rgb(155, 45, 58);
+}
+
+.kamax-text {
+    color: rgb(249, 197, 49);
+}
+
+/* ---------- Contact section ---------- */
+.contact-cta {
+    padding: 80px 8%;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.contact-cta .section-subtitle {
+    color: var(--accent-color);
+}
+
+.contact-cta h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.contact-cta>p:not(.section-subtitle) {
+    color: #d1d5db;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 14px 30px;
+
+    background-color: var(--accent-color);
+    color: var(--white-color);
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+
+    transition: background-color 0.2s ease;
+}
+
+.contact-button:hover {
+    background-color: #a4774d;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #1c2e3c;
+    color: var(--white-color);
+    padding: 60px 8% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+
+    margin-bottom: 50px;
+    align-items: start;
+}
+
+.footer-navigation,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.footer h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.footer-navigation a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-navigation a:hover {
+    color: var(--accent-color);
+}
+
+.footer-bottom {
+    border-top: 1px solid #40515e;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.erkado-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.footer-contact a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    font-weight: 600;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.footer-contact a:hover {
+    color: var(--white-color);
+    text-decoration-color: var(--white-color);
+}
+
+/* ---------- Installation ---------- */
+.installation {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background-color: var(--background-color);
+}
+
+.installation-content {
+    flex: 1;
+    text-align: center;
+}
+
+.installation-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.installation-content>p:last-child {
+    color: #64748b;
+}
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+
+    background: none;
+    border: none;
+
+    color: var(--white-color);
+    font-size: 40px;
+    font-weight: 300;
+
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.lightbox-close:hover {
+    color: var(--accent-color);
+}
+
+
+/* ---------- Back to top button ---------- */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    font-size: 24px;
+    text-decoration: none;
+    line-height: 1;
+    padding-top: 5px;
+
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: background-color 0.2s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.back-to-top:hover {
+    background-color: var(--accent-color);
+}

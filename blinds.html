@@ -4,7 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/blinds.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
     <title>ТОНИКА 78</title>
 </head>
 
@@ -51,8 +56,7 @@
 
                 <article class="blind-card">
                     <div class="blind-image">
-                        <img src="images/horizontal-blinds.jpg"
-                            alt="Хоризонтални щори" onclick="openLightbox(this)">
+                        <img src="images/horizontal-blinds.jpg" alt="Хоризонтални щори" onclick="openLightbox(this)">
                     </div>
                     <div class="blind-content">
                         <h3>Хоризонтални щори</h3>
@@ -71,11 +75,11 @@
 
                 <article class="blind-card">
                     <div class="blind-image">
-                        <img src="images/898864645_1589528366525673_8181518974472031596_n.avif.jpeg" alt="Роло щори"
+                        <img src="images/898864645_1589528366525673_8181518974472031596_n.avif.jpeg" alt="Руло щори"
                             onclick="openLightbox(this)">
                     </div>
                     <div class="blind-content">
-                        <h3>Роло щори</h3>
+                        <h3>Руло щори</h3>
                     </div>
                 </article>
 
@@ -131,8 +135,7 @@
 
                 <article class="blind-card">
                     <div class="blind-image">
-                        <img src="images/curtain-blinds.jpg" alt="Перде щори"
-                            onclick="openLightbox(this)">
+                        <img src="images/curtain-blinds.jpg" alt="Перде щори" onclick="openLightbox(this)">
                     </div>
                     <div class="blind-content">
                         <h3>Перде щори</h3>
@@ -144,9 +147,9 @@
         </section>
 
         <!-- Installation -->
-        <section class="blind-installation">
+        <section class="installation">
 
-            <div class="blind-installation-content">
+            <div class="installation-content">
                 <p class="section-subtitle">НАШАТА УСЛУГА</p>
                 <h2>Изработка и монтаж</h2>
                 <p>
@@ -224,7 +227,13 @@
 
     <!-- Lightbox -->
     <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <img id="lightbox-image" src="" alt="">
+
+        <button class="lightbox-close" onclick="closeLightbox()">
+            &times;
+        </button>
+
+        <img id="lightbox-image" src="" alt="" onclick="event.stopPropagation()">
+
     </div>
 
     <a href="#" class="back-to-top" aria-label="Връщане най-горе">

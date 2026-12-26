@@ -1,0 +1,45 @@
+/* ---------- Header: Mobile ---------- */
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 4%;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header nav {
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 14px;
+    }
+
+    header nav .brand-link img {
+        width: 75px;
+    }
+}
+
+
+/* ---------- Header: Tablet ---------- */
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    header nav .brand-link img {
+        width: 85px;
+    }
+}

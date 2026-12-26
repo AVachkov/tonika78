@@ -1,0 +1,166 @@
+/* ---------- ERKADO Hero ---------- */
+.erkado-hero {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+}
+
+.erkado-hero-content,
+.erkado-hero-image {
+    flex: 1;
+}
+
+.erkado-hero-content h2 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.erkado-hero-content>p:not(.section-subtitle) {
+    color: #64748b;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.erkado-button {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: background-color 0.2s ease;
+}
+
+.erkado-button:hover {
+    background-color: var(--accent-color);
+}
+
+.erkado-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ---------- Door collections ---------- */
+.door-collections {
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.erkado-categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.erkado-category {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.erkado-category-image {
+    height: 600px;
+    overflow: hidden;
+}
+
+.erkado-category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.erkado-category:hover .erkado-category-image img {
+    transform: scale(1.05);
+}
+
+.erkado-category-content {
+    padding: 30px;
+}
+
+.erkado-category-content h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.erkado-category-content p {
+    color: #64748b;
+}
+
+/* ---------- ERKADO Features ---------- */
+.erkado-features {
+    padding: 80px 8%;
+}
+
+.erkado-features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.erkado-features-container article {
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+.erkado-features-container h3 {
+    color: var(--accent-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.erkado-features-container h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.erkado-features-container p {
+    color: #64748b;
+}
+
+/* ---------- ERKADO Showroom ---------- */
+.erkado-showroom {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 8%;
+    background-color: var(--white-color);
+}
+
+.erkado-showroom-image,
+.erkado-showroom-content {
+    flex: 1;
+}
+
+.erkado-showroom-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.erkado-showroom-content h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.erkado-showroom-content>p:not(.section-subtitle) {
+    color: #64748b;
+    margin-bottom: 30px;
+}
