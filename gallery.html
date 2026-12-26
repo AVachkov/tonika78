@@ -9,33 +9,39 @@
 </head>
 
 <body>
+    <!-- Header -->
     <header>
         <h1>ТОНИКА 78</h1>
 
         <nav>
             <a href="index.html">Начало</a>
-            <a href="erkado.html">Врати ERKADO</a>
+
+            <a href="erkado.html" class="brand-link">
+                <img src="images/logo-erkado_360x.png.avif" alt="ERKADO">
+            </a>
+
+            <a href="blinds.html" class="brand-link">
+                <img src="images/logo-kamax.png" alt="KAMAX">
+            </a>
+
             <a href="windows.html">Дограма</a>
-            <a href="doors.html">Врати</a>
-            <a href="blinds.html">Щори</a>
-            <a href="about.html">За нас</a>
             <a href="gallery.html">Галерия</a>
             <a href="contact.html">Контакти</a>
         </nav>
     </header>
 
-
+    <!-- Main -->
     <main>
 
         <!-- Page hero -->
         <section class="page-hero">
-            <p class="section-subtitle">НАШИТЕ ПРОЕКТИ</p>
+            <p class="section-subtitle">НАШИТЕ ДЕЙНОСТИ</p>
             <h2>Нашата галерия</h2>
             <p>Разгледайте част от нашите продукти и реализирани проекти.</p>
         </section>
 
         <!-- Windows gallery -->
-        <section class="gallery-section">
+        <section class="gallery-section gallery-section-light">
 
             <div class="section-heading">
                 <p class="section-subtitle">НАШИТЕ ПРОДУКТИ</p>
@@ -45,12 +51,16 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-window-1.jpg" alt="Дограма">
+                    <img src="images/gallery-window-1.jpg"
+                    alt="Дограма"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-window-2.jpg" alt="Дограма">
+                    <img src="images/gallery-window-2.jpg"
+                    alt="Дограма"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -69,12 +79,16 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-door-1.jpg" alt="Врата">
+                    <img src="images/gallery-door-1.jpg"
+                    alt="Врата"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-door-2.jpg" alt="Врата">
+                    <img src="images/gallery-door-2.jpg"
+                    alt="Врата"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -93,12 +107,16 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-blind-1.jpg" alt="Щори">
+                    <img src="images/gallery-blind-1.jpg"
+                    alt="Щори"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
-                    <img src="images/gallery-blind-2.jpg" alt="Щори">
+                    <img src="images/gallery-blind-2.jpg"
+                    alt="Щори"
+                    onclick="openLightbox(this)">
                     <figcaption>...</figcaption>
                 </figure>
 
@@ -106,7 +124,7 @@
 
         </section>
 
-        <!-- Contact CTA -->
+        <!-- Contact section -->
         <section class="contact-cta">
 
             <p class="section-subtitle">ХАРЕСАХТЕ НЯКОЙ ОТ ПРОДУКТИТЕ?</p>
@@ -118,9 +136,7 @@
             </a>
 
         </section>
-
     </main>
-
 
     <!-- Footer -->
     <footer class="footer">
@@ -139,11 +155,13 @@
                 <h3>Навигация</h3>
 
                 <a href="index.html">Начало</a>
-                <a href="erkado.html">Врати ERKADO</a>
+                <a href="erkado.html" class="brand-link">
+                    <img src="images/logo-erkado_360x.png.avif" alt="ERKADO">
+                </a>
+                <a href="blinds.html" class="brand-link">
+                    <img src="images/logo-kamax.png" alt="KAMAX">
+                </a>
                 <a href="windows.html">Дограма</a>
-                <a href="doors.html">Врати</a>
-                <a href="blinds.html">Щори</a>
-                <a href="about.html">За нас</a>
                 <a href="gallery.html">Галерия</a>
                 <a href="contact.html">Контакти</a>
             </div>
@@ -151,9 +169,15 @@
             <div class="footer-contact">
                 <h3>Контакти</h3>
 
-                <p>Телефон: ...</p>
-                <p>Имейл: ...</p>
-                <p>Адрес: ...</p>
+                <p>Телефон 1: <a href="tel:+359886444123">088 644 4123</a></p>
+                <p>Телефон 2: <a href="tel:+359889071701">088 907 1701</a></p>
+                <p>
+                    Адрес:
+                    <a href="https://maps.app.goo.gl/hsDdhG68wYyMo9Ki8" target="_blank" rel="noopener noreferrer">
+                        бул. „3-ти март“ № 69, 3400 Монтана
+                    </a>
+                </p>
+                <p>Имейл: <a href="mailto:e.vachkova@gmail.com">e.vachkova@gmail.com</a></p>
             </div>
 
         </div>
@@ -163,6 +187,18 @@
         </div>
 
     </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-image" src="" alt="">
+    </div>
+
+    <a href="#" class="back-to-top" aria-label="Връщане най-горе">
+        ⌃
+    </a>
+
+    <script src="js/lightbox.js"></script>
+    <script src="js/back-to-top.js"></script>
 </body>
 
 </html>

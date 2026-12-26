@@ -15,16 +15,22 @@
 
         <nav>
             <a href="index.html">Начало</a>
-            <a href="erkado.html">Врати ERKADO</a>
+
+            <a href="erkado.html" class="brand-link">
+                <img src="images/logo-erkado_360x.png.avif" alt="ERKADO">
+            </a>
+
+            <a href="blinds.html" class="brand-link">
+                <img src="images/logo-kamax.png" alt="KAMAX">
+            </a>
+
             <a href="windows.html">Дограма</a>
-            <a href="doors.html">Врати</a>
-            <a href="blinds.html">Щори</a>
-            <a href="about.html">За нас</a>
             <a href="gallery.html">Галерия</a>
             <a href="contact.html">Контакти</a>
         </nav>
     </header>
 
+    <!-- Main -->
     <main>
 
         <!-- ERKADO Hero -->
@@ -48,7 +54,7 @@
             </div>
 
             <div class="erkado-hero-image">
-                <img src="images/erkado-hero.jpg" alt="Врата ERKADO">
+                <img src="images/erkado-hero.jpeg" alt="Врата ERKADO" onclick="openLightbox(this)">
             </div>
 
         </section>
@@ -60,30 +66,31 @@
             <div class="section-heading">
                 <p class="section-subtitle">КОЛЕКЦИИ</p>
                 <h2>Вратите ERKADO</h2>
-                <p>...</p>
             </div>
 
             <div class="erkado-categories">
 
                 <article class="erkado-category">
                     <div class="erkado-category-image">
-                        <img src="images/erkado-interior.jpg" alt="Интериорна врата ERKADO">
+                        <img src="images/erkado-interior.jpg"
+                        alt="Интериорна врата ERKADO"
+                        onclick="openLightbox(this)">
                     </div>
 
                     <div class="erkado-category-content">
                         <h3>Интериорни врати</h3>
-                        <p>...</p>
                     </div>
                 </article>
 
                 <article class="erkado-category">
                     <div class="erkado-category-image">
-                        <img src="images/erkado-entrance.jpg" alt="Входна врата ERKADO">
+                        <img src="images/erkado-entrance.jpg"
+                        alt="Входна врата ERKADO"
+                        onclick="openLightbox(this)">
                     </div>
 
                     <div class="erkado-category-content">
                         <h3>Входни врати</h3>
-                        <p>...</p>
                     </div>
                 </article>
 
@@ -98,7 +105,6 @@
             <div class="section-heading">
                 <p class="section-subtitle">ERKADO</p>
                 <h2>Детайлите имат значение.</h2>
-                <p>...</p>
             </div>
 
             <div class="erkado-features-container">
@@ -106,19 +112,16 @@
                 <article>
                     <h3>01.</h3>
                     <h4>Дизайн</h4>
-                    <p>...</p>
                 </article>
 
                 <article>
                     <h3>02.</h3>
                     <h4>Разнообразие</h4>
-                    <p>...</p>
                 </article>
 
                 <article>
                     <h3>03.</h3>
                     <h4>Функционалност</h4>
-                    <p>...</p>
                 </article>
 
             </div>
@@ -130,7 +133,9 @@
         <section class="erkado-showroom">
 
             <div class="erkado-showroom-image">
-                <img src="images/showroom.jpg" alt="Изложбената зала на Тоника 78 в Монтана">
+                <img src="images/showroom.jpeg"
+                alt="Офис на Тоника 78 в Монтана"
+                onclick="openLightbox(this)">
             </div>
 
             <div class="erkado-showroom-content">
@@ -151,7 +156,7 @@
         </section>
 
 
-        <!-- Contact CTA -->
+        <!-- Contact section -->
         <section class="contact-cta">
 
             <p class="section-subtitle">ИМАТЕ ВЪПРОСИ?</p>
@@ -165,6 +170,8 @@
             </a>
 
         </section>
+
+        
 
     </main>
 
@@ -185,11 +192,13 @@
                 <h3>Навигация</h3>
 
                 <a href="index.html">Начало</a>
-                <a href="erkado.html">Врати ERKADO</a>
+                <a href="erkado.html" class="brand-link">
+                    <img src="images/logo-erkado_360x.png.avif" alt="ERKADO">
+                </a>
+                <a href="blinds.html" class="brand-link">
+                    <img src="images/logo-kamax.png" alt="KAMAX">
+                </a>
                 <a href="windows.html">Дограма</a>
-                <a href="doors.html">Врати</a>
-                <a href="blinds.html">Щори</a>
-                <a href="about.html">За нас</a>
                 <a href="gallery.html">Галерия</a>
                 <a href="contact.html">Контакти</a>
             </div>
@@ -197,9 +206,15 @@
             <div class="footer-contact">
                 <h3>Контакти</h3>
 
-                <p>Телефон: ...</p>
-                <p>Имейл: ...</p>
-                <p>Адрес: ...</p>
+                <p>Телефон 1: <a href="tel:+359886444123">088 644 4123</a></p>
+                <p>Телефон 2: <a href="tel:+359889071701">088 907 1701</a></p>
+                <p>
+                    Адрес:
+                    <a href="https://maps.app.goo.gl/hsDdhG68wYyMo9Ki8" target="_blank" rel="noopener noreferrer">
+                        бул. „3-ти март“ № 69, 3400 Монтана
+                    </a>
+                </p>
+                <p>Имейл: <a href="mailto:e.vachkova@gmail.com">e.vachkova@gmail.com</a></p>
             </div>
 
         </div>
@@ -210,6 +225,17 @@
 
     </footer>
 
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-image" src="" alt="">
+    </div>
+
+    <a href="#" class="back-to-top" aria-label="Връщане най-горе">
+        ⌃
+    </a>
+
+    <script src="js/lightbox.js"></script>
+    <script src="js/back-to-top.js"></script>
 </body>
 
 </html>

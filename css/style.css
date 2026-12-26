@@ -22,6 +22,10 @@ body {
     line-height: 1.6;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* Header */
 header {
     display: flex;
@@ -56,6 +60,17 @@ nav a {
 
 nav a:hover {
     color: var(--accent-color);
+}
+
+.brand-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.brand-link:hover img {
+    transform: scale(1.05);
 }
 
 /* Hero section */
@@ -119,9 +134,10 @@ nav a:hover {
 
 .hero-image img {
     width: 100%;
-    height: 420px;
-    object-fit: cover;
+    height: 100%;
+    object-fit: contain;
     border-radius: 12px;
+    cursor: pointer;
 }
 
 /* Products section */
@@ -142,17 +158,6 @@ nav a:hover {
     font-weight: 700;
     letter-spacing: 2px;
     margin-bottom: 12px;
-}
-
-.section-heading h2 {
-    font-size: 36px;
-    font-weight: 800;
-    margin-bottom: 15px;
-}
-
-.section-heading>p:last-child {
-    color: #64748b;
-    font-size: 16px;
 }
 
 /* Products container */
@@ -193,6 +198,14 @@ nav a:hover {
 
 .product-card a:hover {
     color: var(--accent-color);
+}
+
+.erkado-text {
+    color: rgb(155, 45, 58);
+}
+
+.kamax-text {
+    color: rgb(249, 197, 49);
 }
 
 /* About section */
@@ -273,19 +286,19 @@ nav a:hover {
 }
 
 /* Gallery container */
-.gallery-container {
+.gallery-preview-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-.gallery-item {
-    height: 280px;
+.gallery-preview-item {
+    height: 450px;
     overflow: hidden;
     border-radius: 10px;
 }
 
-.gallery-item img {
+.gallery-preview-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -293,8 +306,9 @@ nav a:hover {
     transition: transform 0.4s ease;
 }
 
-.gallery-item:hover img {
+.gallery-preview-item:hover img {
     transform: scale(1.05);
+    cursor: pointer;
 }
 
 /* Gallery button */
@@ -420,6 +434,26 @@ nav a:hover {
     text-align: center;
 }
 
+.erkado-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.footer-contact a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    font-weight: 600;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.footer-contact a:hover {
+    color: var(--white-color);
+    text-decoration-color: var(--white-color);
+}
+
 /* Page hero */
 .page-hero {
     padding: 80px 8%;
@@ -525,7 +559,7 @@ nav a:hover {
 }
 
 .window-image {
-    height: 300px;
+    height: 550px;
     overflow: hidden;
 }
 
@@ -534,6 +568,7 @@ nav a:hover {
     height: 100%;
     object-fit: cover;
     transition: transform 0.4s ease;
+    cursor: pointer;
 }
 
 .window-card:hover .window-image img {
@@ -592,7 +627,7 @@ nav a:hover {
     gap: 60px;
 
     padding: 80px 8%;
-    background-color: var(--white-color);
+    background-color: var(--background-color);
 }
 
 .window-installation-content,
@@ -773,9 +808,10 @@ nav a:hover {
 
 .erkado-hero-image img {
     width: 100%;
-    height: 430px;
-    object-fit: cover;
+    height: 100%;
+    object-fit: contain;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 
@@ -798,7 +834,7 @@ nav a:hover {
 }
 
 .erkado-category-image {
-    height: 350px;
+    height: 600px;
     overflow: hidden;
 }
 
@@ -807,6 +843,7 @@ nav a:hover {
     height: 100%;
     object-fit: cover;
     transition: transform 0.4s ease;
+    cursor: pointer;
 }
 
 .erkado-category:hover .erkado-category-image img {
@@ -880,6 +917,7 @@ nav a:hover {
     height: 400px;
     object-fit: cover;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 .erkado-showroom-content h2 {
@@ -926,6 +964,7 @@ nav a:hover {
 
 .blind-card:hover .blind-image img {
     transform: scale(1.05);
+    cursor: pointer;
 }
 
 .blind-content {
@@ -979,12 +1018,13 @@ nav a:hover {
     align-items: center;
     gap: 60px;
     padding: 80px 8%;
-    background-color: var(--white-color);
+    background-color: var(--background-color);
 }
 
 .blind-installation-content,
 .blind-installation-image {
     flex: 1;
+    text-align: center;
 }
 
 .blind-installation-content h2 {
@@ -1032,9 +1072,11 @@ nav a:hover {
     height: 100%;
     object-fit: cover;
     transition: transform 0.4s ease;
+    cursor: pointer;
 }
 
 .gallery-item:hover img {
+    cursor: pointer;
     transform: scale(1.05);
 }
 
@@ -1073,11 +1115,25 @@ nav a:hover {
 
 .contact-card h3 {
     font-size: 21px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .contact-card p {
     color: #64748b;
+}
+
+.contact-card a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    font-weight: 600;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.contact-card a:hover {
+    color: var(--text-color);
+    text-decoration-color: var(--text-color);
 }
 
 /* Working hours */
@@ -1136,4 +1192,68 @@ nav a:hover {
     height: 100%;
     border: 0;
     display: block;
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    cursor: pointer;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    font-size: 24px;
+    text-decoration: none;
+    line-height: 1;
+    padding-top: 5px;
+
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: background-color 0.2s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.back-to-top:hover {
+    background-color: var(--accent-color);
 }
