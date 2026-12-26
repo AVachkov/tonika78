@@ -1,45 +1,576 @@
+/* =============== Mobile navigation =============== */
+
 /* ---------- Header: Mobile ---------- */
 @media (max-width: 600px) {
-
     header {
-        padding: 20px 4%;
-        gap: 15px;
+        padding: 18px 5%;
+        gap: 0;
+    }
+
+    .header-top {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
     }
 
     header h1 {
         font-size: 23px;
     }
 
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+
+        width: 42px;
+        height: 42px;
+        padding: 9px;
+
+        background: none;
+        border: 1px solid var(--primary-color);
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        width: 100%;
+        height: 2px;
+        background-color: var(--primary-color);
+    }
+
     header nav {
-        gap: 15px;
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 18px;
+        padding-top: 20px;
+    }
+
+    header nav.open {
+        display: flex;
     }
 
     header nav a {
+        font-size: 16px;
+    }
+
+    header nav .brand-link img {
+        width: 90px;
+    }
+
+    /* ---------- Footer: Mobile ---------- */
+    .footer {
+        padding: 45px 5% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-bottom: 35px;
+    }
+
+    .footer-about {
+        text-align: center;
+    }
+
+    .footer-navigation {
+        display: none;
+    }
+
+    .footer-contact {
+        gap: 10px;
+    }
+
+    .footer h2 {
+        font-size: 22px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+    /* ---------- Lightbox: Mobile ---------- */
+    .lightbox {
+        padding: 10px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+        max-height: 85%;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 15px;
+        font-size: 35px;
+    }
+
+    /* ---------- Back to top: Mobile ---------- */
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 21px;
+    }
+
+    /* ---------- Page hero: Mobile ---------- */
+    .page-hero {
+        padding: 50px 5%;
+    }
+
+    .page-hero h2 {
+        font-size: 34px;
+        margin-bottom: 15px;
+    }
+
+    .page-hero>p:last-child {
+        font-size: 15px;
+    }
+
+    /* ---------- Installation: Mobile ---------- */
+    .installation {
+        padding: 50px 5%;
+    }
+
+    .installation-content h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .installation-content>p:last-child {
+        font-size: 15px;
+    }
+
+    /* ••••••••••••••• Homepage: Mobile ••••••••••••••• */
+
+    /* ---------- Homepage hero: Mobile ---------- */
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .hero-content {
+        display: contents;
+        text-align: center;
+    }
+
+    .hero-subtitle {
+        grid-row: 1;
+        font-size: 12px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        grid-row: 2;
+        font-size: 32px;
+        line-height: 1.25;
+        margin-bottom: 20px;
+    }
+
+    .hero-description {
+        grid-row: 3;
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .hero-image img {
+        grid-row: 4;
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-button {
+        grid-row: 5;
+        display: block;
+        text-align: center;
+        padding: 14px 20px;
+    }
+
+    /* ---------- Products section: Mobile ---------- */
+
+    .products {
+        padding: 50px 5%;
+    }
+
+    .products-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .product-card {
+        padding: 22px;
+    }
+
+    .product-card h3 {
+        font-size: 19px;
+    }
+
+    .product-card p {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    /* ---------- About section: Mobile ---------- */
+    .about {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 50px 5%;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-content>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    .about-features {
+        display: none;
+    }
+
+    /* ---------- Gallery preview: Mobile ---------- */
+    .gallery-preview {
+        padding: 50px 5%;
+    }
+
+    .gallery-preview-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-preview-item {
+        height: 280px;
+    }
+
+    .gallery-link {
+        margin-top: 25px;
+    }
+
+    .gallery-button {
+        padding: 13px 20px;
         font-size: 14px;
     }
 
-    header nav .brand-link img {
-        width: 75px;
+    /* ---------- Contact section: Mobile ---------- */
+    .contact-cta {
+        padding: 55px 5%;
     }
-}
 
+    .contact-cta h2 {
+        font-size: 28px;
+    }
 
-/* ---------- Header: Tablet ---------- */
-@media (max-width: 900px) {
+    .contact-cta>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
 
-    header {
+    .contact-button {
+        padding: 13px 24px;
+        font-size: 14px;
+    }
+
+    /* ••••••••••••••• Erkado: Mobile ••••••••••••••• */
+
+    /* ---------- ERKADO Hero: Mobile ---------- */
+    .erkado-hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 50px 5%;
+    }
+
+    .erkado-hero-content {
+        display: contents;
+        text-align: center;
+    }
+
+    .erkado-hero-content .section-subtitle {
+        grid-row: 1;
+    }
+
+    .erkado-hero-content h2 {
+        grid-row: 2;
+        font-size: 34px;
+        margin-bottom: 0;
+    }
+
+    .erkado-hero-content>p:not(.section-subtitle) {
+        grid-row: 3;
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    .erkado-hero-image {
+        grid-row: 4;
+    }
+
+    .erkado-button {
+        grid-row: 5;
+        display: block;
+        text-align: center;
+    }
+
+    .erkado-hero-image img {
+        height: auto;
+    }
+
+    /* ---------- Door collections: Mobile ---------- */
+    .door-collections {
+        padding: 50px 5%;
+    }
+
+    .erkado-categories {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .erkado-category-image {
+        height: 350px;
+    }
+
+    .erkado-category-content {
+        padding: 20px;
+    }
+
+    .erkado-category-content h3 {
+        font-size: 19px;
+        margin-bottom: 0;
+    }
+
+    /* ---------- ERKADO Features: Mobile ---------- */
+    .erkado-features {
+        padding: 50px 5%;
+    }
+
+    .erkado-features-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .erkado-features-container article {
+        padding: 20px;
+    }
+
+    .erkado-features-container h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+        margin: 0;
+    }
+
+    .erkado-features-container h4 {
+        font-size: 17px;
+        margin-bottom: 0;
+        margin: 0;
+    }
+
+    .erkado-features-container article {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    /* ---------- ERKADO Showroom: Mobile ---------- */
+    .erkado-showroom {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 50px 5%;
+    }
+
+    .erkado-showroom-content {
+        display: contents;
+        text-align: center;
+    }
+
+    .erkado-showroom-content .section-subtitle {
+        order: 1;
+    }
+
+    .erkado-showroom-content h2 {
+        order: 2;
+        font-size: 30px;
+        margin-bottom: 0;
+    }
+
+    .erkado-showroom-content>p:not(.section-subtitle) {
+        order: 3;
+        margin-bottom: 0;
+    }
+
+    .erkado-showroom-image {
+        order: 4;
+        width: 100%;
+    }
+
+    .erkado-showroom-image img {
+        height: auto;
+    }
+
+    .erkado-button {
+        order: 5;
+        display: block;
+        text-align: center;
+    }
+
+    /* ••••••••••••••• Blinds: Mobile ••••••••••••••• */
+
+    /* ---------- Blind types: Mobile ---------- */
+    .blind-types {
+        padding: 50px 5%;
+    }
+
+    .blind-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .blind-image {
+        height: 150px;
+    }
+
+    .blind-content {
+        padding: 12px;
+    }
+
+    .blind-content h3 {
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    /* ••••••••••••••• Windows: Mobile ••••••••••••••• */
+
+    /* ---------- Window types: Mobile ---------- */
+    .window-types {
+        padding: 50px 5%;
+    }
+
+    .window-container {
+        gap: 12px;
+    }
+
+    .window-image {
+        height: 180px;
+    }
+
+    .window-content {
+        padding: 12px;
+    }
+
+    .window-content h3 {
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    /* ••••••••••••••• Gallery: Mobile ••••••••••••••• */
+
+    /* ---------- Gallery: Mobile ---------- */
+    .page-hero {
+        padding-bottom: 30px;
+    }
+
+    .gallery-navigation {
+        gap: 10px;
+        padding: 0 5% 35px;
+    }
+
+    .gallery-navigation a {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    /* ---------- Gallery sections: Mobile ---------- */
+    .gallery-section {
+        padding: 50px 5%;
+    }
+
+    .gallery-grid {
+        gap: 12px;
+    }
+
+    .gallery-item {
+        height: 180px;
+    }
+
+    .gallery-item figcaption {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    /* ••••••••••••••• Contacts: Mobile ••••••••••••••• */
+
+    /* ---------- Contact information: Mobile ---------- */
+    .contact-information {
+        padding: 50px 5%;
+    }
+
+    .contact-information-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-card {
+        padding: 22px;
+    }
+
+    .contact-card h3 {
+        font-size: 19px;
+    }
+
+    .contact-card p {
+        font-size: 14px;
+    }
+
+    /* ---------- Working hours: Mobile ---------- */
+    .contact-hours {
         flex-direction: column;
         gap: 20px;
-        padding: 20px 5%;
+        padding: 50px 5%;
+        text-align: center;
     }
 
-    header nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
+    .contact-hours-content h2 {
+        font-size: 28px;
+        margin-bottom: 0;
     }
 
-    header nav .brand-link img {
-        width: 85px;
+    .contact-hours-details {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .contact-hours-details p {
+        font-size: 14px;
+    }
+
+    /* ---------- Location: Mobile ---------- */
+    .contact-location {
+        padding: 50px 5%;
+    }
+
+    .contact-map {
+        height: 300px;
     }
 }

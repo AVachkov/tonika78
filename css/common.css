@@ -26,14 +26,19 @@ html {
     scroll-behavior: smooth;
 }
 
+
 /* ---------- Header ---------- */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    
     padding: 25px 8%;
     background-color: var(--white-color);
+}
+
+.menu-toggle {
+    display: none;
 }
 
 /* Logo */
@@ -44,13 +49,13 @@ header h1 {
 }
 
 /* ---------- Navigation ---------- */
-nav {
+header nav {
     display: flex;
     align-items: center;
     gap: 30px;
 }
 
-nav a {
+header nav a {
     text-decoration: none;
     color: var(--text-color);
     font-size: 15px;
@@ -58,7 +63,7 @@ nav a {
     transition: color 0.2s ease;
 }
 
-nav a:hover {
+header nav a:hover {
     color: var(--accent-color);
 }
 
