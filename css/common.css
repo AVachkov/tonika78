@@ -48,6 +48,11 @@ header h1 {
     color: var(--primary-color);
 }
 
+.header-top > a {
+    text-decoration: none;
+    color: inherit;
+}
+
 /* ---------- Navigation ---------- */
 header nav {
     display: flex;
