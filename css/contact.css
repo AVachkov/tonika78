@@ -15,6 +15,12 @@
     background-color: var(--background-color);
     border-radius: 10px;
     text-align: center;
+
+    transition: transform 0.2s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
 }
 
 .contact-card h3 {
