@@ -2,6 +2,8 @@
 
 /* ---------- Header: Mobile ---------- */
 @media (max-width: 600px) {
+    /* ••••••••••••••• Common: Mobile ••••••••••••••• */
+
     header {
         padding: 18px 5%;
         gap: 0;
@@ -572,5 +574,547 @@
 
     .contact-map {
         height: 300px;
+    }
+}
+
+/* =============== Tablet navigation =============== */
+
+/* ---------- Header: Tablet ---------- */
+@media (min-width: 601px) and (max-width: 900px) {
+    /* ••••••••••••••• Common: Tablet ••••••••••••••• */
+
+    header {
+        padding: 20px 5%;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        white-space: nowrap;
+    }
+
+    header nav {
+        gap: 16px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    header nav .brand-link img {
+        width: 80px;
+    }
+
+    /* ---------- Contact section ---------- */
+    .contact-cta {
+        padding: 65px 5%;
+    }
+
+    /* Contact content */
+    .contact-cta h2 {
+        font-size: 32px;
+        margin-bottom: 18px;
+    }
+
+    .contact-cta>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    /* Contact button */
+    .contact-button {
+        padding: 13px 26px;
+        font-size: 14px;
+    }
+
+    /* ---------- Footer ---------- */
+    .footer {
+        padding: 50px 5% 20px;
+    }
+
+    /* Footer container */
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    /* Footer headings */
+    .footer h2 {
+        font-size: 22px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    /* Footer text and links */
+    .footer p,
+    .footer-navigation a {
+        font-size: 13px;
+    }
+
+    /* Footer logo */
+    .erkado-link img {
+        width: 85px;
+    }
+
+    /* ---------- Page hero ---------- */
+    .page-hero {
+        padding: 65px 5%;
+    }
+
+    .page-hero h2 {
+        font-size: 38px;
+        margin-bottom: 18px;
+    }
+
+    .page-hero>p:last-child {
+        max-width: 650px;
+        font-size: 15px;
+    }
+
+    /* ---------- Section heading ---------- */
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    /* Section subtitle */
+    .section-subtitle {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    /* ---------- Installation ---------- */
+    .installation {
+        gap: 35px;
+        padding: 65px 5%;
+    }
+
+    /* Installation content */
+    .installation-content h2 {
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .installation-content>p:last-child {
+        font-size: 15px;
+    }
+
+    /* ---------- Lightbox ---------- */
+    .lightbox {
+        padding: 20px;
+    }
+
+    /* Lightbox image */
+    .lightbox img {
+        max-width: 95%;
+        max-height: 90%;
+    }
+
+    /* Lightbox close button */
+    .lightbox-close {
+        top: 20px;
+        right: 25px;
+        font-size: 36px;
+    }
+
+    /* ---------- Back to top button ---------- */
+    .back-to-top {
+        width: 42px;
+        height: 42px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 22px;
+    }
+
+    /* ••••••••••••••• Homepage: Tablet ••••••••••••••• */
+
+    /* ---------- Hero section ---------- */
+    .hero {
+        gap: 30px;
+        padding: 65px 5%;
+    }
+
+    .hero-content h2 {
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .hero-button {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+    /* ---------- Products section ---------- */
+    .products {
+        padding: 65px 5%;
+    }
+
+    /* Products container */
+    .products-container {
+        gap: 15px;
+    }
+
+    /* Product cards */
+    .product-card {
+        padding: 22px;
+    }
+
+    .product-card h3 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    .product-card p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .product-card a {
+        font-size: 14px;
+    }
+
+    /* ---------- About section ---------- */
+    .about {
+        gap: 40px;
+        padding: 75px 5%;
+    }
+
+    /* About content */
+    .about-content h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .about-content>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .about-button {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+    /* About features */
+    .about-features {
+        gap: 15px;
+    }
+
+    .feature {
+        padding: 20px;
+    }
+
+    .feature h3 {
+        font-size: 18px;
+    }
+
+    .feature p {
+        font-size: 15px;
+    }
+
+    /* ---------- Gallery preview ---------- */
+    .gallery-preview {
+        padding: 70px 5%;
+    }
+
+    /* Gallery container */
+    .gallery-preview-container {
+        gap: 15px;
+    }
+
+    .gallery-preview-item {
+        height: 300px;
+    }
+
+    /* Gallery button */
+    .gallery-link {
+        margin-top: 30px;
+    }
+
+    .gallery-button {
+        padding: 13px 24px;
+        font-size: 14px;
+    }
+
+    /* ••••••••••••••• Homepage: Tablet ••••••••••••••• */
+
+    /* ---------- ERKADO Hero ---------- */
+    .erkado-hero {
+        gap: 35px;
+        padding: 65px 5%;
+    }
+
+    /* Hero content */
+    .erkado-hero-content h2 {
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    .erkado-hero-content>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    /* Hero button */
+    .erkado-button {
+        padding: 13px 22px;
+        font-size: 14px;
+    }
+
+    /* Hero image */
+    .erkado-hero-image img {
+        height: auto;
+    }
+
+    /* ---------- Door collections ---------- */
+    .door-collections {
+        padding: 65px 5%;
+    }
+
+    /* Door categories */
+    .erkado-categories {
+        gap: 20px;
+    }
+
+    /* Category images */
+    .erkado-category-image {
+        height: 400px;
+    }
+
+    /* Category content */
+    .erkado-category-content {
+        padding: 22px;
+    }
+
+    .erkado-category-content h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .erkado-category-content p {
+        font-size: 15px;
+    }
+
+    /* ---------- ERKADO Features ---------- */
+    .erkado-features {
+        padding: 65px 5%;
+    }
+
+    /* Features container */
+    .erkado-features-container {
+        gap: 15px;
+    }
+
+    /* Feature cards */
+    .erkado-features-container article {
+        padding: 20px;
+    }
+
+    /* Feature headings */
+    .erkado-features-container h3 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .erkado-features-container h4 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    /* Feature description */
+    .erkado-features-container p {
+        font-size: 14px;
+    }
+
+    /* ---------- ERKADO Showroom ---------- */
+    .erkado-showroom {
+        gap: 35px;
+        padding: 65px 5%;
+    }
+
+    /* Showroom image */
+    .erkado-showroom-image img {
+        height: 320px;
+    }
+
+    /* Showroom content */
+    .erkado-showroom-content h2 {
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .erkado-showroom-content>p:not(.section-subtitle) {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    /* ---------- Blind types ---------- */
+    .blind-types {
+        padding: 65px 5%;
+    }
+
+    /* Blind container */
+    .blind-container {
+        gap: 15px;
+    }
+
+    /* Blind images */
+    .blind-image {
+        height: 190px;
+    }
+
+    /* Blind content */
+    .blind-content {
+        padding: 18px;
+    }
+
+    .blind-content h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .blind-content p {
+        font-size: 14px;
+    }
+
+    /* ---------- Window types ---------- */
+    .window-types {
+        padding: 65px 5%;
+    }
+
+    /* Window container */
+    .window-container {
+        gap: 20px;
+    }
+
+    /* Window images */
+    .window-image {
+        height: 350px;
+    }
+
+    /* Window content */
+    .window-content {
+        padding: 22px;
+    }
+
+    .window-content h3 {
+        font-size: 21px;
+        margin-bottom: 10px;
+    }
+
+    .window-content p {
+        font-size: 15px;
+    }
+
+    /* ---------- Gallery page hero ---------- */
+    .page-hero {
+        padding-bottom: 40px;
+    }
+
+    /* ---------- Gallery navigation ---------- */
+    .gallery-navigation {
+        gap: 15px;
+        padding: 0 5% 40px;
+    }
+
+    .gallery-navigation a {
+        padding: 11px 20px;
+        font-size: 14px;
+    }
+
+    /* ---------- Gallery sections ---------- */
+    .gallery-section {
+        padding: 65px 5%;
+    }
+
+    /* ---------- Gallery grid ---------- */
+    .gallery-grid {
+        gap: 18px;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    /* ---------- Image captions ---------- */
+    .gallery-item figcaption {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    /* ---------- Contact information ---------- */
+    .contact-information {
+        padding: 65px 5%;
+    }
+
+    /* Contact cards container */
+    .contact-information-container {
+        gap: 15px;
+    }
+
+    /* Contact cards */
+    .contact-card {
+        padding: 22px;
+    }
+
+    .contact-card h3 {
+        font-size: 19px;
+        margin-bottom: 10px;
+    }
+
+    .contact-card p {
+        font-size: 14px;
+    }
+
+    /* Contact links */
+    .contact-card a {
+        font-size: 14px;
+    }
+
+    /* ---------- Working hours ---------- */
+    .contact-hours {
+        gap: 35px;
+        padding: 65px 5%;
+    }
+
+    /* Working hours content */
+    .contact-hours-content h2 {
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .contact-hours-content>p:last-child {
+        font-size: 15px;
+    }
+
+    /* Working hours details */
+    .contact-hours-details {
+        padding: 22px;
+    }
+
+    .contact-hours-details p {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    /* ---------- Location ---------- */
+    .contact-location {
+        padding: 65px 5%;
+    }
+
+    /* Contact map */
+    .contact-map {
+        height: 330px;
     }
 }
