@@ -17,6 +17,12 @@
             "category": "windows",
             "alt": "alt text",
             "caption": "bla bla"
+        },
+        {
+            "filename": "0-02-01-b74f6933e4ac6ba8d9f224cc93050a38ab84fbe4219589de0271a07a28c4925e_225ad83dcaa.jpg",
+            "category": "doors",
+            "alt": "pvcsdaw",
+            "caption": "description"
         }
     ]
 }
