@@ -17,7 +17,9 @@
     <!-- Header -->
     <header>
         <div class="header-top">
-            <a href="index.html"><h1>ТОНИКА 78</h1></a>
+            <a href="index.html">
+                <h1>ТОНИКА 78</h1>
+            </a>
 
             <button class="menu-toggle" aria-label="Отваряне на менюто" aria-expanded="false">
                 <span></span>
@@ -67,18 +69,7 @@
                 <h2>Дограма</h2>
             </div>
 
-            <div class="gallery-grid">
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-window-1.jpg" alt="Дограма" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-window-2.jpg" alt="Дограма" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
+            <div class="gallery-grid" id="windows-gallery-grid">
             </div>
 
         </section>
@@ -91,18 +82,7 @@
                 <h2>Врати</h2>
             </div>
 
-            <div class="gallery-grid">
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-door-1.jpg" alt="Врата" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-door-2.jpg" alt="Врата" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
+            <div class="gallery-grid" id="doors-gallery-grid">
             </div>
 
         </section>
@@ -115,18 +95,7 @@
                 <h2>Щори</h2>
             </div>
 
-            <div class="gallery-grid">
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-blind-1.jpg" alt="Щори" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
-                <figure class="gallery-item">
-                    <img src="images/gallery-blind-2.jpg" alt="Щори" onclick="openLightbox(this)">
-                    <figcaption>...</figcaption>
-                </figure>
-
+            <div class="gallery-grid" id="blinds-gallery-grid">
             </div>
 
         </section>
@@ -213,6 +182,14 @@
     <script src="js/lightbox.js"></script>
     <script src="js/back-to-top.js"></script>
     <script src="js/menu.js"></script>
+    <script>
+        fetch("gallery.json")
+            .then(response => response.json())
+            .then(data => {
+                console.log(data);
+            });
+    </script>
+    <script src="js/gallery.js"></script>
 </body>
 
 </html>
